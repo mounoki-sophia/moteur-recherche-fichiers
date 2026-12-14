@@ -1,0 +1,4 @@
+Java est un langage de programmation oriente objet.
+Il permet de creer des applications multiplateformes.
+Les structures de donnees comme HashMap et TreeMap sont tres utiles.
+Un serveur socket permet la communication entre deux machines.
